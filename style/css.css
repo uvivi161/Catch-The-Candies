@@ -1,0 +1,306 @@
+
+@font-face {
+  font-family: 'Basic';
+   src:
+      url(../images/comic.ttf) format("truetype");
+}
+@font-face {
+  font-family: 'Basic2';
+   src:url(../images/avichai.TTF) format("truetype");
+
+}
+
+body{
+
+ margin-top: 0px;  
+ padding-bottom: 0px;
+
+}
+
+#game_background{
+  z-index: -1000;
+  width: 100vw;
+  height: 100vh;
+  position: absolute;
+  top: 0px;
+  opacity: 70%;
+  
+}
+
+*{
+  font-family: 'Basic', sans-serif;
+}
+
+@keyframes moveAcrossRight {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(100vh);
+  }
+}
+
+
+#chamudi {
+  display: inline;
+  position: absolute;
+  bottom: 0px;
+  width: auto;
+}
+
+#chamudi_pic {
+ 
+  width: 200px;
+}
+
+#bomb {
+  display: none;
+  height: 80%;
+  width: 60%;
+  position: absolute;
+
+}
+
+#bomb_div {
+  display: flex;
+  justify-content: space-around;
+}
+
+@keyframes fontChange {
+  0% { font-size: 90px; }
+  25% { font-size: 70px;
+  text-shadow: none; }
+  50% { font-size: 80px;
+      text-shadow: 2px 2px 2px rgb(26, 232, 36); }
+  75% { font-size: 70px;
+      text-shadow: none; }
+  100% { font-size: 90px; 
+      text-shadow: 4px 4px 4px rgb(212, 148, 18); }
+  }
+
+.finish{
+  width: 100%;
+  height: 200px;
+  background-color:#F99CAE;
+  position: absolute;
+  top:40%;
+  display: none;
+  opacity: 50%;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+  text-align: center;
+  
+}
+
+#your_score{
+  background-color:#F99CAE;
+  border-radius: 20px;
+  width: 100px;
+  height: 50px;
+  margin-bottom: 30px;
+  margin-top: 30px;
+  margin-left: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  text-align: center;
+  
+}
+
+
+#timer{
+  background-color:#F99CAE;
+  border-radius: 20px;
+  margin-left: 30px;
+  width: 100px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+
+
+}
+
+body{
+  overflow-x: hidden;
+}
+
+@keyframes slideIn {
+  from {
+      transform: translateX(-100%);
+  }
+  to {
+      transform: translateX(0);
+  }
+}
+.animate {
+  animation: slideIn 1s forwards;
+}
+
+#background_img{
+  width:  100%;
+  height: 30%;
+  z-index: -999;
+  position: absolute;
+  top: 0px;
+  
+}
+
+
+#refresh{
+  display: none;
+  position: absolute;
+  bottom: 40px;
+  left: 40px;
+  background-color:#F99CAE;
+  height: 60px;
+  width: 130px;
+  text-align: center;
+  border-radius: 20px;
+  font-size: 25px;
+  font-family: 'Basic2';
+
+}
+
+#refresh:hover{
+  background-color:#fa6e83;
+
+}
+
+
+/* -------------עמוד הבית------------ */
+
+#start{
+  font-size: 150px;
+  text-align: center;
+  position: absolute;
+  top:40vh;
+  left: 40vw;
+  color: #fa6e83;
+}
+@keyframes fontChange {
+  0% { font-size: 150px; }
+  100% { font-size: 150px; 
+      text-shadow: 4px 4px 4px }
+  }
+
+
+#main_page {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-around;
+}
+
+#main_img {
+  background-image: url(../images/main.jpg);
+  width: 700px;
+  height: 700px;
+  background-repeat: no-repeat;
+  margin-top: 3%;
+}
+
+#sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around
+}
+
+#tytle_img {
+  width: 400px;
+  height: 300px;
+  margin-top: 3%;
+}
+
+
+#instruction {
+  display: none;
+  align-items: center;
+  flex-direction: column;
+  width: 52%;
+  height: 55%;
+  background-color: #FCE6A1;
+  position: absolute;
+  opacity: 70%;
+  margin-top: 20vh;
+
+  
+}
+
+#game_ins {
+  height: 60px;
+  width: 130px;
+  text-align: center;
+  border-radius: 20px;
+  font-size: 20px;
+
+}
+.text{
+  direction: rtl;
+  text-align: center;
+  display: block;
+  opacity: 100%;
+  font-size: 20px;
+  font-weight: bolder;
+  font-family: 'Basic2';
+
+}
+#level{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+#level_text{
+  margin-top: 10px;
+  height: 30px;
+  width: 25px;
+  border-radius: 10px;
+  border: 4px solid #69C3CC;;
+
+}
+#span_text{
+  font-size: 30px;
+  color: #69C3CC;
+  font-weight: bolder;
+  font-family: 'Basic2';
+
+}
+
+
+#begin{
+  
+  height: 60px;
+  width: 130px;
+  text-align: center;
+  border-radius: 20px;
+  font-size: 20px;
+
+}
+
+.btn1{
+    font-family: 'Basic2';
+    background-color:#FCC2B5;
+
+
+}
+
+.btn1:hover{
+  background-color:#fa6e83;
+
+}
+
+#close{
+  margin-top: 50px;
+}
+
+#here_will_be_candies{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}

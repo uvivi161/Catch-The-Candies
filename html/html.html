@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catch The Candies</title>
+    <link rel="stylesheet" href="../style/css.css">
+    <link rel="shortcut icon" href="../images/main.jpg" />
+
+</head>
+
+<body>
+
+    
+    <audio id="catch"> <source src="../sound/collect.mp3" ></audio>
+    <audio id="boom"> <source src="../sound/boooom1.mp3" type="audio/mpeg"></audio>
+    <audio id="heart"> <source src="../sound/catch.mp3" type="audio/mpeg"></audio>
+    <audio id="claps"> <source src="../sound/claps-44774.mp3" type="audio/mpeg"></audio>
+    <audio id="loser"> <source src="../sound/no-luck-too-bad-disappointing-sound-effect-112943.mp3" type="audio/mpeg"></audio>
+
+   
+   
+    <span id="start">start?</span>
+    <img id="background_img" src="../images/bacground.png" alt="backgound">
+    <img id="game_background" src="../images/game_background.jpg" >
+
+    <div id="score"></div>
+    <div id="chamudi"> <img id="chamudi_pic" src="../images/boy.png" alt="chamudi"></div>
+
+    <div id="candy_div"></div>
+
+    <div id="your_score"></div>
+
+    <div id="timer">01:00</div>
+
+        <div id="lose" class="deco finish">
+            <span>Ooooops</span>
+        </div>
+
+        <div id="win" class="deco finish">
+            <span id="win_span">congratulations</span>
+        </div>
+    
+
+
+    <div id="bomb_div"><img id="bomb" src="../images/boom2.png" alt="boooom"></div>
+
+<button id="refresh">למשחק חוזר</button>
+
+    <script src="../scripts/data.js"></script>
+    <script src="../scripts/js.js"></script>
+
+</body>
+
+</html>
